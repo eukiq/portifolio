@@ -1,0 +1,109 @@
+/* ============================
+   CONTATO
+============================ */
+
+.contact {
+  background-color: var(--color-surface);
+}
+
+/* Conteúdo principal */
+.contact-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  max-width: 760px;
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+/* Título */
+.contact-content h2 {
+  margin-bottom: 24px;
+
+  font-size: clamp(2.3rem, 5vw, 4rem);
+  line-height: 1.15;
+  letter-spacing: -2px;
+}
+
+/* Destaque */
+.contact-content h2 span {
+  color: var(--color-primary);
+}
+
+/* Descrição */
+.contact-content p {
+  max-width: 580px;
+
+  margin-bottom: 36px;
+
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+/* E-mail */
+.contact-email {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  padding: 16px 24px;
+
+  background-color: var(--color-primary-light);
+  color: var(--color-primary-dark);
+
+  border: 1px solid var(--color-primary-soft);
+  border-radius: var(--radius-md);
+
+  font-size: 1.05rem;
+  font-weight: 600;
+
+  transition: var(--transition-normal);
+}
+
+/* Hover do e-mail */
+.contact-email:hover {
+  background-color: var(--color-primary);
+  color: #ffffff;
+
+  border-color: var(--color-primary);
+
+  transform: translateY(-3px);
+}
+
+/* Redes sociais */
+.contact-socials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+
+  margin-top: 36px;
+}
+
+/* Links sociais */
+.contact-socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: var(--color-text-secondary);
+
+  font-size: 0.95rem;
+  font-weight: 500;
+
+  transition: var(--transition-fast);
+}
+
+/* Hover */
+.contact-socials a:hover {
+  color: var(--color-primary);
+}
+
+/* Ícones */
+.contact-content i {
+  width: 18px;
+  height: 18px;
+}

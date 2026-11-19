@@ -1,0 +1,98 @@
+/* ============================
+   RESET CSS
+============================ */
+
+/* Remove margens e paddings padrões */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Comportamento de rolagem */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Evita problemas com largura */
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+
+/* Remove estilos padrões de links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Remove marcadores de listas */
+ul,
+ol {
+  list-style: none;
+}
+
+/* Imagens mais previsíveis */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Inputs e botões herdam a tipografia */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Remove bordas padrões */
+button,
+input,
+textarea,
+select {
+  border: none;
+  outline: none;
+}
+
+/* Botões */
+button {
+  background: none;
+  cursor: pointer;
+}
+
+/* Evita que textos ultrapassem elementos */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+/* Evita deformação de mídias */
+img,
+video {
+  height: auto;
+}
+
+/* Remove estilos padrões de tabelas */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Seleção de texto */
+::selection {
+  background-color: #ddd6fe;
+  color: #17151d;
+}

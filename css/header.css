@@ -1,0 +1,109 @@
+/* ============================
+   HEADER / NAVEGAÇÃO
+============================ */
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  background-color: rgba(248, 247, 252, 0.85);
+  backdrop-filter: blur(12px);
+
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Estrutura principal do header */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  height: 80px;
+}
+
+/* Logo e nome */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Símbolo */
+.logo-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  background-color: var(--color-primary);
+  color: #ffffff;
+
+  border-radius: 12px;
+
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+/* Nome */
+.logo-name {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+
+/* Links de navegação */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+/* Links individuais */
+.nav-links a {
+  font-size: 0.95rem;
+  font-weight: 500;
+
+  color: var(--color-text-secondary);
+
+  transition: var(--transition-fast);
+}
+
+/* Hover dos links */
+.nav-links a:hover {
+  color: var(--color-primary);
+}
+
+/* Botão de contato */
+.nav-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 11px 20px;
+
+  background-color: var(--color-primary);
+  color: #ffffff;
+
+  border-radius: var(--radius-sm);
+
+  font-size: 0.9rem;
+  font-weight: 600;
+
+  transition: var(--transition-normal);
+}
+
+/* Hover do botão */
+.nav-contact:hover {
+  background-color: var(--color-primary-dark);
+  transform: translateY(-2px);
+}
+
+/* Remove o efeito de link padrão */
+.nav-contact:hover {
+  color: #ffffff;
+}

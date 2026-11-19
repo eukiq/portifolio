@@ -1,0 +1,65 @@
+/* ============================
+   LAYOUT GERAL
+============================ */
+
+/* Container: limita a largura e centraliza o conteúdo */
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+/* Seções principais */
+.section {
+  padding: 100px 0;
+}
+
+/* Títulos e descrições de seção */
+.section-header {
+  max-width: 650px;
+  margin-bottom: 48px;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+  letter-spacing: -1.5px;
+}
+
+.section-description {
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+/* Layout flexível */
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Layout em duas colunas */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+/* Layout em três colunas */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* Separador visual */
+.section-divider {
+  width: 100%;
+  height: 1px;
+  background-color: var(--color-border);
+}

@@ -1,0 +1,522 @@
+/* ========================================
+   NOTEBOOKS MENORES
+======================================== */
+
+@media (max-width: 1200px) {
+  :root {
+    --container-padding: 32px;
+  }
+
+  .hero-container {
+    gap: 40px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(3rem, 5.5vw, 4.5rem);
+    letter-spacing: -2px;
+  }
+
+  .hero-image {
+    max-width: 360px;
+  }
+
+  .about-content {
+    gap: 40px;
+  }
+
+  .projects-grid {
+    gap: 22px;
+  }
+}
+
+/* ========================================
+   TABLETS
+======================================== */
+
+@media (max-width: 900px) {
+  :root {
+    --container-padding: 28px;
+  }
+
+  /* Espaçamento das seções */
+  .section {
+    padding: 80px 0;
+  }
+
+  /* Navegação */
+  .nav-links {
+    gap: 20px;
+  }
+
+  .nav-contact {
+    display: none;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: auto;
+    padding: 120px 0 80px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 32px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(2.8rem, 6vw, 4rem);
+    letter-spacing: -2px;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .hero-image {
+    max-width: 320px;
+  }
+
+  /* Sobre */
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  /* Projetos */
+  .projects-grid {
+    grid-template-columns: 1fr;
+    max-width: 650px;
+    margin: 0 auto;
+    gap: 24px;
+  }
+
+  .project-content {
+    padding: 24px;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+  :root {
+    --container-padding: 20px;
+  }
+
+  /* ======================================
+     NAVEGAÇÃO
+  ====================================== */
+
+  .navbar {
+    height: 68px;
+  }
+
+  .logo {
+    gap: 8px;
+  }
+
+  .logo-mark {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+    border-radius: 10px;
+  }
+
+  .logo-name {
+    font-size: 0.82rem;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-links a {
+    font-size: 0.75rem;
+  }
+
+  .nav-contact {
+    display: none;
+  }
+
+  /* ======================================
+     SEÇÕES
+  ====================================== */
+
+  .section {
+    padding: 56px 0;
+  }
+
+  .section-heading {
+    margin-bottom: 28px;
+  }
+
+  .section-heading h2 {
+    font-size: 1.9rem;
+    letter-spacing: -1px;
+  }
+
+  .section-heading p {
+    font-size: 0.9rem;
+    line-height: 1.7;
+  }
+
+  /* ======================================
+     HERO - TROCA DE LAYOUT
+  ====================================== */
+
+  .hero {
+    min-height: auto;
+    padding: 105px 0 55px;
+  }
+
+  .hero-container {
+    display: block;
+  }
+
+  /* Esconde o Hero original */
+  .hero-content,
+  .hero-visual {
+    display: none;
+  }
+
+  /* Mostra o Hero exclusivo para mobile */
+  .hero-mobile {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .hero-mobile-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 16px;
+    color: var(--color-primary);
+    font-size: 0.76rem;
+    font-weight: 600;
+  }
+
+  .hero-mobile-eyebrow::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    background-color: var(--color-primary);
+    border-radius: 50%;
+  }
+
+  .hero-mobile h1 {
+    max-width: 420px;
+    font-size: clamp(2.35rem, 10vw, 3rem);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -1.8px;
+    margin-bottom: 18px;
+  }
+
+  .hero-mobile h1 span {
+    display: block;
+    color: var(--color-primary);
+  }
+
+  .hero-mobile-description {
+    max-width: 420px;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin-bottom: 22px;
+  }
+
+  /* Tecnologias */
+  .hero-mobile-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 24px;
+  }
+
+  .hero-mobile-technologies span {
+    padding: 6px 10px;
+    background-color: var(--color-surface-soft);
+    color: var(--color-text-secondary);
+    border: 1px solid var(--color-border);
+    border-radius: 50px;
+    font-size: 0.7rem;
+    font-weight: 500;
+  }
+
+  /* Ações */
+  .hero-mobile-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .hero-mobile-primary,
+  .hero-mobile-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 11px 16px;
+    border-radius: var(--radius-sm);
+    font-size: 0.8rem;
+    font-weight: 600;
+    transition: var(--transition-normal);
+  }
+
+  .hero-mobile-primary {
+    background-color: var(--color-primary);
+    color: #fff;
+    border: 1px solid var(--color-primary);
+  }
+
+  .hero-mobile-primary:hover {
+    background-color: var(--color-primary-dark);
+    transform: translateY(-2px);
+  }
+
+  .hero-mobile-secondary {
+    background-color: transparent;
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+  }
+
+  .hero-mobile-secondary:hover {
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+    transform: translateY(-2px);
+  }
+
+  /* ======================================
+     SOBRE
+  ====================================== */
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .about-text {
+    gap: 14px;
+  }
+
+  .about-text p {
+    font-size: 0.9rem;
+    line-height: 1.7;
+  }
+
+  .about-details {
+    gap: 12px;
+  }
+
+  .about-item {
+    padding: 16px;
+  }
+
+  .about-label {
+    font-size: 0.75rem;
+  }
+
+  .about-value {
+    font-size: 0.88rem;
+  }
+
+  /* ======================================
+     PROJETOS
+  ====================================== */
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .project-image {
+    aspect-ratio: 16 / 9;
+  }
+
+  .project-content {
+    padding: 18px;
+  }
+
+  .project-number {
+    margin-bottom: 10px;
+    font-size: 0.68rem;
+  }
+
+  .project-content h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+  }
+
+  .project-content p {
+    font-size: 0.84rem;
+    line-height: 1.65;
+    margin-bottom: 18px;
+  }
+
+  .project-technologies {
+    gap: 6px;
+    margin-bottom: 20px;
+  }
+
+  .project-technologies span {
+    padding: 5px 9px;
+    font-size: 0.68rem;
+  }
+
+  .project-links {
+    gap: 14px;
+  }
+
+  .project-links a {
+    font-size: 0.78rem;
+  }
+
+  /* ======================================
+     CONTATO
+  ====================================== */
+
+  .contact-content {
+    max-width: 100%;
+  }
+
+  .contact-content h2 {
+    font-size: 2.1rem;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
+  }
+
+  .contact-content p {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin-bottom: 26px;
+  }
+
+  .contact-email {
+    max-width: 100%;
+    padding: 12px 14px;
+    font-size: 0.78rem;
+    gap: 8px;
+  }
+
+  .contact-socials {
+    gap: 18px;
+    margin-top: 28px;
+  }
+
+  .contact-socials a {
+    font-size: 0.78rem;
+  }
+}
+
+/* ========================================
+   MOBILE PEQUENO
+======================================== */
+
+@media (max-width: 380px) {
+  :root {
+    --container-padding: 16px;
+  }
+
+  /* Navegação */
+  .logo-name {
+    display: none;
+  }
+
+  .nav-links {
+    gap: 10px;
+  }
+
+  .nav-links a {
+    font-size: 0.7rem;
+  }
+
+  /* Hero */
+  .hero {
+    padding-top: 100px;
+  }
+
+  .hero-mobile h1 {
+    font-size: 2.2rem;
+    letter-spacing: -1.5px;
+  }
+
+  .hero-mobile-description {
+    font-size: 0.86rem;
+  }
+
+  .hero-mobile-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-mobile-primary,
+  .hero-mobile-secondary {
+    width: 100%;
+  }
+
+  /* Projetos */
+  .project-content {
+    padding: 16px;
+  }
+
+  /* Contato */
+  .contact-content h2 {
+    font-size: 1.85rem;
+  }
+
+  .contact-email {
+    font-size: 0.72rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-image {
+    max-width: 360px;
+  }
+
+  .code-window {
+    width: 260px;
+  }
+
+  .code-content {
+    font-size: 9px;
+  }
+
+  .tech-card {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-image {
+    max-width: 320px;
+  }
+
+  .code-window {
+    width: 240px;
+  }
+
+  .tech-card {
+    gap: 7px;
+    padding: 9px;
+  }
+
+  .tech-card-icon {
+    width: 30px;
+    height: 30px;
+    font-size: 12px;
+  }
+
+  .tech-card-info strong {
+    font-size: 10px;
+  }
+
+  .floating-card {
+    font-size: 8px;
+    padding: 7px 10px;
+  }
+}

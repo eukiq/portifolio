@@ -1,0 +1,100 @@
+/* ============================
+   ANIMAÇÕES
+============================ */
+
+/* Entrada suave */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Aparecimento */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Flutuação */
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Home */
+
+/* Elementos textuais */
+.hero-content > * {
+  animation: fadeUp 0.7s ease both;
+}
+
+/* Delays progressivos */
+.hero-eyebrow {
+  animation-delay: 0.1s;
+}
+
+.hero-content h1 {
+  animation-delay: 0.2s;
+}
+
+.hero-description {
+  animation-delay: 0.3s;
+}
+
+.hero-technologies {
+  animation-delay: 0.4s;
+}
+
+.hero-actions {
+  animation-delay: 0.5s;
+}
+
+/* Elemento visual */
+.hero-image {
+  animation:
+    fadeIn 1s ease both,
+    float 5s ease-in-out 1s infinite;
+}
+
+/* Cards de projetos */
+.project-card {
+  animation: fadeUp 0.6s ease both;
+}
+
+/* Interações */
+.project-card,
+.about-item,
+.btn-primary,
+.btn-secondary,
+.contact-email {
+  will-change: transform;
+}
+
+/* Acessibilidade: reduz animações para quem prefere menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

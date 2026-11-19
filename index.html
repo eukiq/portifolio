@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Portfólio de Kaike Almeida, desenvolvedor front-end. Conheça meus projetos, habilidades e evolução na programação."
+    />
+
+    <meta name="theme-color" content="#0c0c0c" />
+
+    <title>Kaike Almeida | Desenvolvedor Front-end</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/sobre.css" />
+    <link rel="stylesheet" href="css/projetos.css" />
+    <link rel="stylesheet" href="css/contato.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsividade.css" />
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <nav class="navbar container" aria-label="Navegação principal">
+        <!-- Logo -->
+        <a href="#home" class="logo">
+          <span class="logo-mark">K.</span>
+          <span class="logo-name">Kaike Almeida</span>
+        </a>
+
+        <!-- Navegação -->
+        <ul class="nav-links">
+          <li><a href="#home">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+        </ul>
+
+        <!-- Contato -->
+        <a href="#contato" class="nav-contact">
+          Entre em contato
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+      </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <!-- HOME -->
+      <section id="home" class="hero">
+        <div class="hero-container container">
+          <!-- Apresentação -->
+          <div class="hero-content">
+            <span class="hero-eyebrow"> Desenvolvedor Front-end </span>
+
+            <h1>
+              Olá, eu sou
+              <span>Kaike.</span>
+            </h1>
+
+            <p class="hero-description">
+              Desenvolvo interfaces digitais modernas, explorando tecnologia,
+              design e funcionalidade para transformar ideias em experiências
+              web.
+            </p>
+
+            <!-- Tecnologias -->
+            <div class="hero-technologies">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <!-- Ações -->
+            <div class="hero-actions">
+              <a href="#projetos" class="btn-primary">
+                Ver projetos
+                <i data-lucide="arrow-down"></i>
+              </a>
+
+              <a href="#contato" class="btn-secondary">
+                Contato
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Elemento visual da Home -->
+          <div class="hero-visual">
+            <div class="hero-image">
+              <!-- Ponto de luz decorativo -->
+              <span class="visual-glow"></span>
+
+              <!-- Linha de conexão -->
+              <div class="visual-line visual-line-one"></div>
+              <div class="visual-line visual-line-two"></div>
+
+              <!-- Janela principal de código -->
+              <div class="code-window">
+                <div class="code-window-header">
+                  <div class="window-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+
+                  <span class="window-title">index.html</span>
+                </div>
+
+                <div class="code-content">
+                  <div>
+                    <span class="code-number">01</span>
+                    <span class="code-purple">&lt;section</span>
+                    <span class="code-blue">class</span>=<span
+                      class="code-green"
+                      >"hero"</span
+                    ><span class="code-purple">&gt;</span>
+                  </div>
+
+                  <div>
+                    <span class="code-number">02</span> &nbsp;&nbsp;<span
+                      class="code-purple"
+                      >&lt;h1&gt;</span
+                    >
+                  </div>
+
+                  <div>
+                    <span class="code-number">03</span>
+                    &nbsp;&nbsp;&nbsp;&nbsp;Hello, world!
+                  </div>
+
+                  <div>
+                    <span class="code-number">04</span> &nbsp;&nbsp;<span
+                      class="code-purple"
+                      >&lt;/h1&gt;</span
+                    >
+                  </div>
+
+                  <div>
+                    <span class="code-number">05</span>
+                    <span class="code-purple">&lt;/section&gt;</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card HTML -->
+              <div class="tech-card html-card">
+                <div class="tech-card-icon html-icon">5</div>
+
+                <div class="tech-card-info">
+                  <span>Estruturas</span>
+                  <strong>HTML5</strong>
+                </div>
+              </div>
+
+              <!-- Card CSS -->
+              <div class="tech-card css-card">
+                <div class="tech-card-icon css-icon">3</div>
+
+                <div class="tech-card-info">
+                  <span>Estilizações</span>
+                  <strong>CSS3</strong>
+                </div>
+              </div>
+
+              <!-- Card JS -->
+              <div class="tech-card js-card">
+                <div class="tech-card-icon js-icon">JS</div>
+
+                <div class="tech-card-info">
+                  <span>Interações</span>
+                  <strong>JavaScript</strong>
+                </div>
+              </div>
+
+              <!-- Card decorativo -->
+              <div class="floating-card">
+                <span class="floating-card-dot"></span>
+                <span>Construindo Experiências Digitais</span>
+              </div>
+            </div>
+          </div>
+          <!-- HERO MOBILE -->
+          <div class="hero-mobile">
+            <span class="hero-mobile-eyebrow"> Desenvolvedor Front-End </span>
+
+            <h1>
+              Construindo interfaces
+              <span>com propósito.</span>
+            </h1>
+
+            <p class="hero-mobile-description">
+              Desenvolvedor em formação, focado em criar interfaces modernas,
+              funcionais e experiências digitais intuitivas.
+            </p>
+
+            <div class="hero-mobile-technologies">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="hero-mobile-actions">
+              <a href="#projetos" class="hero-mobile-primary"> Ver projetos </a>
+
+              <a href="#contato" class="hero-mobile-secondary">
+                Entrar em contato
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE -->
+      <section id="sobre" class="about section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-eyebrow">Conheça um pouco mais</span>
+            <h2>Sobre mim</h2>
+          </div>
+
+          <div class="about-content">
+            <div class="about-text">
+              <p>
+                Desde que conheci a programação, despertou em mim uma vontade
+                constante de aprender, explorar e entender como a tecnologia
+                funciona.
+              </p>
+
+              <p>
+                Encontrei no desenvolvimento front-end uma forma de unir lógica,
+                criatividade e construção de interfaces. Atualmente, estudo e
+                desenvolvo projetos utilizando HTML, CSS e JavaScript, buscando
+                aprimorar minhas habilidades e construir aplicações cada vez
+                melhores.
+              </p>
+
+              <p>
+                Meu objetivo é evoluir profissionalmente na área de
+                desenvolvimento, adquirir experiência prática e transformar meu
+                conhecimento em soluções reais.
+              </p>
+            </div>
+
+            <!-- Informações -->
+            <div class="about-details">
+              <div class="about-item">
+                <span class="about-label">Área</span>
+                <span class="about-value">Front-end Development</span>
+              </div>
+
+              <div class="about-item">
+                <span class="about-label">Estudando</span>
+                <span class="about-value">HTML, CSS e JavaScript</span>
+              </div>
+
+              <div class="about-item">
+                <span class="about-label">Objetivo</span>
+                <span class="about-value">Desenvolvimento profissional</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJETOS -->
+      <section id="projetos" class="projects section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-eyebrow">O que venho construindo</span>
+            <h2>Projetos</h2>
+            <p>
+              Projetos desenvolvidos durante meus estudos e minha evolução no
+              desenvolvimento web.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- PROJETO 01 -->
+            <article class="project-card">
+              <div class="project-image">
+                <img
+                  src="imagens/form.png"
+                  alt="Preview do projeto de login e registro"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="project-content">
+                <span class="project-number">01 / WEB INTERFACE</span>
+
+                <h3>Registration Form</h3>
+
+                <p>
+                  Interface de login e cadastro com transições, validação de
+                  campos e layout responsivo, desenvolvida para explorar
+                  interatividade e construção de interfaces.
+                </p>
+
+                <div class="project-technologies">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+
+                <div class="project-links">
+                  <a
+                    href="https://eukiq.github.io/registration-form/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Visualizar projeto
+                    <i data-lucide="arrow-up-right"></i>
+                  </a>
+
+                  <a
+                    href="https://github.com/eukiq/registration-form"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub
+                    <i data-lucide="github"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- PROJETO 02 -->
+            <article class="project-card">
+              <div class="project-image project-image-landing">
+                <img
+                  src="imagens/landing.png"
+                  alt="Preview do projeto NexTech"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="project-content">
+                <span class="project-number">02 / LANDING PAGE</span>
+
+                <h3>NexTech</h3>
+
+                <p>
+                  Landing page com identidade visual voltada à tecnologia,
+                  explorando organização de conteúdo, composição visual,
+                  navegação e responsividade.
+                </p>
+
+                <div class="project-technologies">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+
+                <div class="project-links">
+                  <a
+                    href="https://eukiq.github.io/NexTech/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Visualizar projeto
+                    <i data-lucide="arrow-up-right"></i>
+                  </a>
+
+                  <a
+                    href="https://github.com/eukiq/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub
+                    <i data-lucide="github"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section id="contato" class="contact section">
+        <div class="container">
+          <div class="contact-content">
+            <span class="section-eyebrow">Vamos conversar</span>
+
+            <h2>
+              Tem um projeto ou
+              <span>oportunidade?</span>
+            </h2>
+
+            <p>
+              Estou aberto a oportunidades, conexões e novos desafios que
+              contribuam para minha evolução profissional.
+            </p>
+
+            <a href="mailto:eukiq02@gmail.com" class="contact-email">
+              eukiq02@gmail.com
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+
+            <div class="contact-socials">
+              <a
+                href="https://github.com/eukiq"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+                <i data-lucide="github"></i>
+              </a>
+
+              <a
+                href="https://www.instagram.com/__kaikx/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© 2026 Kaike Almeida</p>
+        <p>Desenvolvido por mim, com dedicação e aprendizado contínuo.</p>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+    <!-- Inicialização dos ícones -->
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
