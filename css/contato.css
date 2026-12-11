@@ -55,10 +55,11 @@
   color: var(--color-primary-dark);
 
   border: 1px solid var(--color-primary-soft);
-  border-radius: var(--radius-md);
+  border-radius: 0;
 
   font-size: 1.05rem;
   font-weight: 600;
+  min-height: 56px;
 
   transition: var(--transition-normal);
 }
@@ -70,7 +71,8 @@
 
   border-color: var(--color-primary);
 
-  transform: translateY(-3px);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
 }
 
 /* Redes sociais */
@@ -95,11 +97,13 @@
   font-weight: 500;
 
   transition: var(--transition-fast);
+  padding: 8px 0;
 }
 
 /* Hover */
 .contact-socials a:hover {
   color: var(--color-primary);
+  transform: translateY(-3px);
 }
 
 /* Ícones */

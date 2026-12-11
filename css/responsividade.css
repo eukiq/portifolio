@@ -296,11 +296,11 @@
 
   .about-content {
     grid-template-columns: 1fr;
-    gap: 24px;
+    gap: 28px;
   }
 
   .about-text {
-    gap: 14px;
+    gap: 18px;
   }
 
   .about-text p {
@@ -405,6 +405,9 @@
   .contact-socials {
     gap: 18px;
     margin-top: 28px;
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 14px;
   }
 
   .contact-socials a {
