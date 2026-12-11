@@ -175,8 +175,7 @@
   }
 
   /* Esconde o Hero original */
-  .hero-content,
-  .hero-visual {
+  .hero-content {
     display: none;
   }
 
@@ -213,6 +212,7 @@
     line-height: 1.08;
     letter-spacing: -1.8px;
     margin-bottom: 18px;
+    color: #fff;
   }
 
   .hero-mobile h1 span {
@@ -225,6 +225,7 @@
     font-size: 0.9rem;
     line-height: 1.7;
     margin-bottom: 22px;
+    color: #fff;
   }
 
   /* Tecnologias */
@@ -237,8 +238,8 @@
 
   .hero-mobile-technologies span {
     padding: 6px 10px;
-    background-color: var(--color-surface-soft);
-    color: var(--color-text-secondary);
+    background-color: #b194ff;
+    color: white;
     border: 1px solid var(--color-border);
     border-radius: 50px;
     font-size: 0.7rem;
@@ -280,7 +281,7 @@
 
   .hero-mobile-secondary {
     background-color: transparent;
-    color: var(--color-text);
+    color: var(--color-primary);
     border: 1px solid var(--color-border);
   }
 
