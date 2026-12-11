@@ -13,9 +13,17 @@
 /* Estrutura principal */
 .hero-container {
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
+  grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: 30px;
+
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(10, 10, 10, 0.45)),
+    url("../imagens/backgroundev.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 /* Conteúdo textual */
@@ -29,7 +37,8 @@
   align-items: center;
   gap: 10px;
 
-  margin-bottom: 24px;
+  margin-top: 30px;
+  margin-bottom: 30px;
 
   color: var(--color-primary);
   font-size: 0.9rem;
@@ -53,6 +62,7 @@
   font-weight: 800;
   line-height: 1.08;
   letter-spacing: -3px;
+  color: white;
 
   margin-bottom: 24px;
 }
@@ -70,6 +80,7 @@
   line-height: 1.8;
 
   margin-bottom: 32px;
+  color: white;
 }
 
 /* Tecnologias */
@@ -101,6 +112,7 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 14px;
+  margin-bottom: 30px;
 }
 
 /* Botão principal */
@@ -139,7 +151,7 @@
 
   padding: 14px 24px;
 
-  background-color: transparent;
+  background-color: white;
   color: var(--color-text);
 
   border: 1px solid var(--color-border);
